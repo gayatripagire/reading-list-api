@@ -37,11 +37,7 @@ reading-list-api/
 
 ## Setup and Installation
 
-1. Clone the repository:
-
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
+1. Clone the repository
 
 2. Navigate to the project folder:
 
